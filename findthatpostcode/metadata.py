@@ -13,8 +13,8 @@ with open(
     ENTITIES = {e: k for k, v in AREA_TYPES.items() for e in v["entities"]}
 
 KEY_AREA_TYPES = [
-    ("Key", ["ctry", "rgn", "cty", "laua", "ward", "msoa21", "pcon"]),
-    ("Secondary", ["ttwa", "pfa", "lsoa21", "oa21", "npark"]),
+    ("Key", ["ctry", "rgn", "cty", "laua", "ward", "msoa21", "pcon", "cauth"]),
+    ("Secondary", ["ttwa", "pfa", "lsoa21", "oa21", "npark", "par"]),
     ("Health", ["ccg", "nhser", "hb", "lhb", "icb"]),
     ("Other / inactive", ["lep", "eer", "bua11", "buasd11", "wz11", "teclec"]),
 ]

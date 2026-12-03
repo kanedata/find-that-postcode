@@ -164,3 +164,6 @@ class MockElasticsearch:
 
     def clear_scroll(self, **kwargs):
         pass
+
+    def options(self, **kwargs):
+        return self

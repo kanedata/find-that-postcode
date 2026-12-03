@@ -116,7 +116,6 @@ def import_placenames(url=None, es_index=PLACENAMES_INDEX):
 
                 record = {
                     "_index": es_index,
-                    "_type": "_doc",
                     "_op_type": "update",
                     "_id": row[place_code],
                     "doc_as_upsert": True,

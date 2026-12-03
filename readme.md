@@ -191,7 +191,6 @@ curl "http://localhost:9200/geo_postcode/_doc/SW1A+1AA?pretty"
 ```json
 {
   "_index": "postcode",
-  "_type": "postcode",
   "_id": "SW1A 1AA",
   "_version": 1,
   "found": true,
@@ -255,7 +254,6 @@ curl "http://localhost:9200/geo_area/_doc/E00046056?pretty"
 ```json
 {
   "_index": "postcode",
-  "_type": "code",
   "_id": "E00046056",
   "_version": 2,
   "found": true,

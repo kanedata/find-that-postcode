@@ -54,7 +54,6 @@ def import_nspl(url=None, es_index=PC_INDEX):
             for i in reader:
                 record = {
                     "_index": es_index,
-                    "_type": "_doc",
                     "_op_type": "update",
                     "_id": i["pcds"],
                     "doc_as_upsert": True,

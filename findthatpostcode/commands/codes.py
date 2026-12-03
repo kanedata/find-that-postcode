@@ -116,7 +116,6 @@ def import_rgc(url=None, es_index=ENTITY_INDEX):
                 entities.append(
                     {
                         "_index": es_index,
-                        "_type": "_doc",
                         "_op_type": "update",
                         "_id": entity["Entity code"],
                         "doc_as_upsert": True,
@@ -259,7 +258,6 @@ def import_chd(url=None, es_index=AREA_INDEX, encoding=DEFAULT_ENCODING):
                     area["alternative_names"].append(h["name_welsh"])
         areas[area_code] = {
             "_index": es_index,
-            "_type": "_doc",
             "_op_type": "update",
             "_id": area_code,
             "doc_as_upsert": True,
@@ -338,7 +336,6 @@ def import_msoa_names(url=MSOA_2011_URL, es_index=AREA_INDEX):
         area_updates.append(
             {
                 "_index": es_index,
-                "_type": "_doc",
                 "_op_type": "update",
                 "_id": areacode,
                 "doc_as_upsert": True,

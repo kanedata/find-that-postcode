@@ -76,7 +76,6 @@ def import_new_pcon(area_index=AREA_INDEX, postcode_index=PC_INDEX):
     to_update = [
         {
             "_index": area_index,
-            "_type": "_doc",
             "_op_type": "update",
             "_id": area_id,
             "doc_as_upsert": True,
@@ -86,7 +85,6 @@ def import_new_pcon(area_index=AREA_INDEX, postcode_index=PC_INDEX):
     ] + [
         {
             "_index": area_index,
-            "_type": "_doc",
             "_op_type": "update",
             "_id": area_id,
             "doc_as_upsert": True,
@@ -126,7 +124,6 @@ def import_new_pcon(area_index=AREA_INDEX, postcode_index=PC_INDEX):
                 postcode = f"{postcode[:-3].strip()} {postcode[-3:]}"
                 record = {
                     "_index": postcode_index,
-                    "_type": "_doc",
                     "_op_type": "update",
                     "_id": postcode,
                     "doc": {

@@ -32,7 +32,6 @@ def process_csv(
         if postcode:
             pc = es.get(
                 index=es_config.get("es_index", "geo_postcode"),
-                doc_type=es_config.get("es_type", "_doc"),
                 id=postcode,
                 ignore=[404],
             )
@@ -45,7 +44,6 @@ def process_csv(
                         elif code:
                             area = es.get(
                                 index="geo_area",
-                                doc_type=es_config.get("es_type", "_doc"),
                                 id=code,
                                 ignore=[404],
                                 _source_excludes=["boundary"],

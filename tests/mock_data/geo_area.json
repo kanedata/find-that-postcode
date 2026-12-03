@@ -1,7 +1,6 @@
 [
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "S02000783",
     "_score": 0.99999964,
     "_source": {
@@ -29,7 +28,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "E01020135",
     "_score": 0.9999991,
     "_source": {
@@ -239,7 +237,7 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
+
     "_id": "E01020122",
     "_score": 0.9999991,
     "_source": {
@@ -449,7 +447,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "E00046056",
     "_score": 0.99999887,
     "_source": {
@@ -479,7 +476,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "E00074423",
     "_score": 0.9999973,
     "_source": {
@@ -509,7 +505,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "E00016520",
     "_score": 0.9999964,
     "_source": {
@@ -539,7 +534,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "S00000469",
     "_score": 0.9999935,
     "_source": {
@@ -570,7 +564,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "E33025320",
     "_score": 0.99998784,
     "_source": {
@@ -598,7 +591,6 @@
   },
   {
     "_index": "geo_area",
-    "_type": "_doc",
     "_id": "E36005088",
     "_score": 0.99998707,
     "_source": {

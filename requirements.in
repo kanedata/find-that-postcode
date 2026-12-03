@@ -1,6 +1,6 @@
 Flask
 Flask-Cors
-elasticsearch==7.8.1
+elasticsearch==9.5
 gunicorn
 requests
 requests-cache

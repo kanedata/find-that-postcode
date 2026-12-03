@@ -32,20 +32,17 @@ def close_db(e=None):
 
 def init_db(reset=False):
     es = get_db()
-    doc_type = "_doc"
 
     for index, mapping in INDEXES.items():
-        if es.indices.exists(index) and reset:
+        if es.indices.exists(index=index) and reset:
             click.echo(f"[elasticsearch] deleting '{index}' index...")
             res = es.indices.delete(index=index)
             click.echo(f"[elasticsearch] response: '{res}'")
         click.echo(f"[elasticsearch] creating '{index}' index...")
         res = es.indices.create(index=index)
 
-        res = es.indices.put_mapping(
-            doc_type=doc_type, body=mapping, index=index, include_type_name=True
-        )
-        click.echo(f"[elasticsearch] set mapping on {index} index, {doc_type} type")
+        res = es.indices.put_mapping(body=mapping, index=index)
+        click.echo(f"[elasticsearch] set mapping on {index} index")
 
 
 def get_log_db():

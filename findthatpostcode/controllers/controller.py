@@ -40,7 +40,6 @@ class Controller:
             es_config = {}
         data = es.get(
             index=es_config.get("es_index", cls.es_index),
-            doc_type=es_config.get("es_type", cls.es_type),
             id=cls.parse_id(id),
             ignore=[404],
             _source_excludes=es_config.get("_source_exclude", []),

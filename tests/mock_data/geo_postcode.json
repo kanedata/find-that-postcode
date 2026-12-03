@@ -1,7 +1,6 @@
 [
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4AT",
     "_score": 10.739184,
     "_source": {
@@ -57,7 +56,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4EJ",
     "_score": 10.159322,
     "_source": {
@@ -114,7 +112,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4FL",
     "_score": 10.116511,
     "_source": {
@@ -171,7 +168,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4BQ",
     "_score": 9.869918,
     "_source": {
@@ -225,7 +221,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4AP",
     "_score": 9.51421,
     "_source": {
@@ -279,7 +274,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4AY",
     "_score": 9.160393,
     "_source": {
@@ -333,7 +327,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4AJ",
     "_score": 8.792905,
     "_source": {
@@ -387,7 +380,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4DE",
     "_score": 8.4484415,
     "_source": {
@@ -440,7 +432,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4AU",
     "_score": 8.359177,
     "_source": {
@@ -493,7 +484,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "EX36 4BG",
     "_score": 8.244867,
     "_source": {
@@ -546,7 +536,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "IG10 1PZ",
     "_score": 0.99999917,
     "_source": {
@@ -599,7 +588,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "PO14 1NT",
     "_score": 0.9999988,
     "_source": {
@@ -653,7 +641,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "NG7 3LF",
     "_score": 0.9999987,
     "_source": {
@@ -707,7 +694,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "CW6 9AE",
     "_score": 0.9999979,
     "_source": {
@@ -760,7 +746,6 @@
   },
   {
     "_index": "geo_postcode",
-    "_type": "_doc",
     "_id": "LE3 3PZ",
     "_score": 0.99999774,
     "_source": {

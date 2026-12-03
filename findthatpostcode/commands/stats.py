@@ -197,7 +197,6 @@ def import_imd2025(url=IMD2025_URL, es_index=AREA_INDEX):
         }
         area_update = {
             "_index": es_index,
-            "_type": "_doc",
             "_op_type": "update",
             "_id": area["lsoa_code"],
             "doc": {
@@ -247,7 +246,6 @@ def import_imd2019(url=IMD2019_URL, es_index=AREA_INDEX):
         }
         area_update = {
             "_index": es_index,
-            "_type": "_doc",
             "_op_type": "update",
             "_id": area["lsoa_code"],
             "doc": {
@@ -297,7 +295,6 @@ def import_imd2015(url=IMD2015_URL, es_index=AREA_INDEX):
         }
         area_update = {
             "_index": es_index,
-            "_type": "_doc",
             "_op_type": "update",
             "_id": area["lsoa_code"],
             "doc": {

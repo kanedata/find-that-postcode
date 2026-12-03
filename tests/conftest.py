@@ -153,7 +153,6 @@ class MockElasticsearch:
             }
         return {
             "_index": kwargs["index"],
-            "_type": "_doc",
             "_id": kwargs["id"],
             "found": False,
         }

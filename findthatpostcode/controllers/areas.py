@@ -69,7 +69,7 @@ class Areatype(Controller):
         search_params = {
             "index": "geo_area",
             "body": query,
-            "sort": "_id:asc",
+            "sort": "code.keyword",
         }
         if pagination:
             search_params["from_"] = pagination.from_

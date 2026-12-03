@@ -34,7 +34,7 @@ flask import boundaries "/data/boundaries/nawelectoralregions_201812_WA_BGC.geoj
 flask import boundaries "/data/boundaries/nhsregionlocaloffices_201904_EN_BGC.geojson"
 flask import boundaries "/data/boundaries/nhsregions_202207_EN_BGC.geojson"
 flask import boundaries "/data/boundaries/npark_202112_GB_BGC.geojson"
-flask import boundaries "/data/boundaries/parishandnoncivilparishedareas_202112_EW_BGC.geojson"
+flask import boundaries "/data/boundaries/PARNCP_MAY_2026_EW_BGC_-1454306012318281472.geojson" --code-field=PARNCP26CD
 flask import boundaries "/data/boundaries/parishes_202205_EW_BGC.geojson"
 flask import boundaries "/data/boundaries/pcon_202112_UK_BGC.geojson"
 flask import boundaries "/data/boundaries/pfa_202112_EW_BGC.geojson"

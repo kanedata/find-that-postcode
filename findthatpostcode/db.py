@@ -21,7 +21,11 @@ INDEXES = {
 
 def get_db():
     if "db" not in g:
-        g.db = Elasticsearch(current_app.config["ES_URL"])
+        if current_app.debug:
+            verify_certs = False
+        else:
+            verify_certs = True
+        g.db = Elasticsearch(current_app.config["ES_URL"], verify_certs=verify_certs)
 
     return g.db
 

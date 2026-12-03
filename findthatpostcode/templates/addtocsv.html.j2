@@ -181,7 +181,7 @@
 
 {% block bodyscripts %}
 <script>
-  var hash_url = {{ url_for('postcodes.multi_hash', _external = true) | tojson }};
+  var hash_url = {{ url_for('postcodes.multi_hash', _external = true, _scheme = "https") | tojson }};
 </script>
 <script src="{{ url_for('static', filename='js/csv.js') }}"></script>
 {% endblock %}
